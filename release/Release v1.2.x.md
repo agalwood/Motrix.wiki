@@ -9,19 +9,16 @@ A function that many people propose to implement, mainly to solve the pain point
 
 The macOS version of the system tray icon has a black design that is close to the design style of the macOS menu bar.
 
-<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1553318390317-16e7a310-c923-4f01-a34b-d247c8e4da3f.png" width="24" height="24" alt="mo-tray-normal@2x.png" />
-Normal status
+<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1553318390317-16e7a310-c923-4f01-a34b-d247c8e4da3f.png" width="16" height="16" alt="mo-tray-normal@2x.png" />
+ Normal status                 <img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1553318428091-1a5a9401-ac42-498e-8e8b-60e61ce00947.png" width="16" height="16" alt="mo-tray-active@2x.png" />
+ Active status
 
-<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1553318428091-1a5a9401-ac42-498e-8e8b-60e61ce00947.png" width="24" height="24" alt="mo-tray-active@2x.png" />
-Active status
 
 Windows and Linux use a colorful icon as a system tray icon.
 
-<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1553318589282-28796583-44d6-49bb-aed3-6b97eac05e85.png" width="24" height="24" alt="mo-tray-colorful-normal.png" />
-Normal status
-
-<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1553318745352-40352486-7038-4b24-8887-7949aca63897.png" width="24" height="24" alt="mo-tray-colorful-active.png" />
-Active status
+<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1553318589282-28796583-44d6-49bb-aed3-6b97eac05e85.png" width="16" height="16" alt="mo-tray-colorful-normal.png" />
+ Normal status                 <img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1553318745352-40352486-7038-4b24-8887-7949aca63897.png" width="16" height="16" alt="mo-tray-colorful-active.png" />
+ Active status
 
 #### Functional difference
 Due to API differences in the operating system, the tray icon function is somewhat different.
