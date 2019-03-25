@@ -36,11 +36,11 @@ The previous version of Motrix added BT task steps is really cumbersome, the lat
 
 The exclusive seed icon, the icon has been shown on the top.
 
-Torrent icoThe function menu of "Open torrent file" has also been added to the main menu and tray menu of the application. Support for selecting torrent and adding tasks.
+<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1553320978873-8c03203a-22d9-4108-9faa-200b7c2a4818.png" width="256" height="256" />
+
+The function menu of "Open torrent file" has also been added to the main menu and tray menu of the application. Support for selecting torrent and adding tasks.
 
 It also supports dragging in the torrent to add tasks to the main application window, thanks to [Kay](https://github.com/Raistlin916) for implementing this feature.
-
-<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1553320978873-8c03203a-22d9-4108-9faa-200b7c2a4818.png" width="256" height="256" />
 
 ### Internationalization
 In addition to the existing Simplified Chinese and English versions, Motrix v1.2.X adds more language support, thanks to the community's contribution🙏
