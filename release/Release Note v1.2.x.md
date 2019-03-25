@@ -1,5 +1,3 @@
-# Motrix v1.2.x Release Note
-
 Motrix v1.2.X includes a number of new features in addition to some regular bug fixes. Mainly reflected in the integration with the operating system, making Motrix easier to use.
 
 ### System Tray
