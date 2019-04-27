@@ -51,6 +51,7 @@ Three new translations have been added :
 - Fix: Thunder link thunder:// parsing error [#209](https://github.com/agalwood/Motrix/issues/209)
 - Improve: Automatically trim each url when add task [#221](https://github.com/agalwood/Motrix/issues/221)
 - Improve: The text inside the app is no longer selected when dragging the app window [#186](https://github.com/agalwood/Motrix/issues/186)
-- Improve: Manually updated BT tracker for the latest [trackers_best](https://github.com/ngosang/trackerslist/blob/master/trackers_best.txt)
+- Feat: Preferences edit or sync tracker server from [ngosang/trackerslist](https://github.com/ngosang/trackerslist)
+- Improve: Intercept the magnet link and automatically show the new task dialog
 - Improve: After the BT task is downloaded, remind that you are seeding
-- Improve: Unify the size of the “Folder” icon
+- Improve: Some UI adjustments
