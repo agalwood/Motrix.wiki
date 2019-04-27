@@ -30,7 +30,7 @@ The small icon of macOS version supports clicking to show/hide the main form of 
 
 Tray menuBy the way, the macOS version also supports dragging seeds to small tray icons, and Windows and Linux system interfaces are not supported.
 
-<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1553518549217-959d6b3d-8b3e-4591-b531-7e8e48e65dc9.png" width="280" height="200" />
+<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1553518549217-959d6b3d-8b3e-4591-b531-7e8e48e65dc9.png" width="280" />
 
 ### Support for associated .torrent files
 
@@ -38,7 +38,7 @@ The previous version of Motrix added BT task steps is really cumbersome, the lat
 
 The exclusive seed icon, the icon has been shown on the top.
 
-<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1553320978873-8c03203a-22d9-4108-9faa-200b7c2a4818.png" width="256" height="256" />
+<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1553320978873-8c03203a-22d9-4108-9faa-200b7c2a4818.png" width="256" />
 
 The function menu of "Open torrent file" has also been added to the main menu and tray menu of the application. Support for selecting torrent and adding tasks.
 

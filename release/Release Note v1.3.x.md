@@ -8,7 +8,7 @@ Due to the busy work in the previous period, the previously planned "task list r
 
 ### Dark Mode
 
-<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1556367203193-e51fe820-4035-49a9-9bd5-9ec9d023a2cd.png" width="768" height="576" alt="" />
+<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1556367203193-e51fe820-4035-49a9-9bd5-9ec9d023a2cd.png" width="768" alt="" />
 
 #### How to enable
 
@@ -16,7 +16,7 @@ If you are a Windows or Linux user, you will need to manually switch the app app
 
 If you are a macOS user (the system has been upgraded to Mojave and the appearance set to dark mode), after Motrix is updated to v1.3.x, your Motrix look and feel has been automatically switched to dark mode, of course you can switch it manually.
 
-<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1556367203180-f06f550b-524f-444f-b2e1-82f05aac42a1.png" width="768" height="576" alt="" />
+<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1556367203180-f06f550b-524f-444f-b2e1-82f05aac42a1.png" width="768" alt="" />
 
 This version adapts the system tray icon in dark mode.
 
@@ -24,9 +24,9 @@ In order to realize the feature that the system tray icon still has a small gree
 
 My approach is to switch between different icons depending on the system settings. If you are interested, you can read the code by yourself: P
 
-<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1556367203450-24d3cf5d-96bf-4b8f-b331-ecfdab108b28.png" width="400" height="300" alt="" />
+<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1556367203450-24d3cf5d-96bf-4b8f-b331-ecfdab108b28.png" width="400" alt="" />
 
-<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1556078388006-5086dcbc-344e-4a3f-baff-95e780584d67.png" width="400" height="300" alt="" />
+<img src="https://cdn.nlark.com/yuque/0/2019/png/129147/1556078388006-5086dcbc-344e-4a3f-baff-95e780584d67.png" width="400" alt="" />
 
 ### Automatically check for updates
 
