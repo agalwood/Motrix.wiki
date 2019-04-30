@@ -48,6 +48,7 @@ Three new translations have been added :
 
 ### Other updates
 
+- Fix: Preference basic & lab save config fail [#240](https://github.com/agalwood/Motrix/issues/240)
 - Fix: Thunder link thunder:// parsing error [#209](https://github.com/agalwood/Motrix/issues/209)
 - Improve: Automatically trim each url when add task [#221](https://github.com/agalwood/Motrix/issues/221)
 - Improve: The text inside the app is no longer selected when dragging the app window [#186](https://github.com/agalwood/Motrix/issues/186)
