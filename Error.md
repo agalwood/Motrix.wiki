@@ -1,6 +1,6 @@
-# Error Code
+## Error Code (EXIT STATUS)
 
-## EXIT STATUS
+This document is referenced from [https://aria2.github.io/manual/en/html/aria2c.html#exit-status](https://aria2.github.io/manual/en/html/aria2c.html#exit-status)
 
 Because aria2 can handle multiple downloads at once, it encounters lots of errors in a session. aria2 returns the following exit status based on the last error encountered.
 
