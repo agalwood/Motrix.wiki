@@ -1,5 +1,3 @@
-# Motrix v1.4.x Release Note
-
 ![img](https://cdn-images-1.medium.com/max/1600/1*OPDqCPYhptzFsTvr-nUkxw@2x.png)
 
 Motrix v1.4.x has arrived and with the latest release we’ve improved download task management and added some new preferences. Here’s an overview of the headline features in the latest update:
