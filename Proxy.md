@@ -5,10 +5,14 @@ This document is referenced from https://aria2.github.io/manual/en/html/aria2c.h
 The proxy protocol only supports **http** or **https**.
 Support simple user password authentication.
 
+Proxy value format: `[http://][USER:PASSWORD@]HOST[:PORT]`
+
+`[]` Optional Parameter
+
 🌰For Example:
 
 `http://127.0.0.1:6666`
 
-`https://192.168.50.110`
+`https://192.168.50.110:8443`
 
 `http://user123:iampassword@127.0.0.1:7788`
