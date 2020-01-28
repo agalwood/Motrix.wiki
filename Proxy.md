@@ -2,7 +2,7 @@
 
 This document is referenced from https://aria2.github.io/manual/en/html/aria2c.html#cmdoption-all-proxy
 
-The proxy protocol only supports http or https.
+The proxy protocol only supports **http** or **https**.
 Support simple user password authentication.
 
 🌰For Example:
