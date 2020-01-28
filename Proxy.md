@@ -5,6 +5,8 @@ This document is referenced from https://aria2.github.io/manual/en/html/aria2c.h
 The proxy protocol only supports **http** or **https**.
 Support simple user password authentication.
 
+Please use a proxy client to convert the remote proxy server(SS, V2Ray) to a local http proxy.
+
 Proxy value format: `[http://][USER:PASSWORD@]HOST[:PORT]`
 
 `[]` Optional Parameter
