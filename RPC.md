@@ -1,3 +1,5 @@
+Motrix's JSON-RPC port is **16800**, default `rpc-secret` is empty.
+
 ## RPC authorization secret token
 
 This document is referenced from [https://aria2.github.io/manual/en/html/aria2c.html#rpc-authorization-secret-token](https://aria2.github.io/manual/en/html/aria2c.html#rpc-authorization-secret-token)
