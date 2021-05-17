@@ -2,7 +2,8 @@
 
 This document is referenced from https://aria2.github.io/manual/en/html/aria2c.html#cmdoption-all-proxy
 
-The proxy protocol only supports **http** or **https**.
+The proxy protocol only supports **http** or **https**, not support **socks5**, please convert to http protocol first.
+
 Support simple user password authentication.
 
 Please use a proxy client to convert the remote proxy server(SS, V2Ray) to a local http proxy.
