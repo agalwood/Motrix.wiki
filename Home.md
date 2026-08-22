@@ -1,14 +1,11 @@
-Welcome to the Motrix wiki!
+# Motrix Documentation
 
-## Contents
+Looking for help with Motrix? Our documentation has moved to the official Motrix website, where it is easier to read and kept up to date.
 
-- Release Notes
-  - [v1.5.x](https://github.com/agalwood/Motrix/wiki/Release-Note-v1.5.x)
-  - [v1.4.x](https://github.com/agalwood/Motrix/wiki/Release-Note-v1.4.x)
-  - [v1.3.x](https://github.com/agalwood/Motrix/wiki/Release-Note-v1.3.x)
-  - [v1.2.x](https://github.com/agalwood/Motrix/wiki/Release-Note-v1.2.x)
-- [Browser Extensions](https://github.com/agalwood/Motrix/wiki/Browser-Extensions)
-- [Proxy Guide](https://github.com/agalwood/Motrix/wiki/Proxy)
-- [JSON-RPC](https://github.com/agalwood/Motrix/wiki/RPC)
-- [Error Code](https://github.com/agalwood/Motrix/wiki/Error)
-- [中文帮助文档](https://www.yuque.com/moapp/help)
+## [Read the Motrix Manual →](https://motrix.app/manual/)
+
+The manual covers getting started, managing downloads, BitTorrent and magnet links, network settings, browser extensions, plugins, troubleshooting, and more.
+
+This GitHub Wiki is no longer maintained. Older Wiki pages may be incomplete or out of date, so please use the official manual for the latest information.
+
+Still need help? [Search existing issues](https://github.com/agalwood/Motrix/issues) or [ask the community](https://github.com/agalwood/Motrix/discussions).
